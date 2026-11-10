@@ -1,2 +1,2 @@
-// 2026/10/05 - 30days
-const FAN_SERVER_URL = "https://discord.gg/WZQZ8F6Xh";
+// 2026/11/10 - 30days
+const FAN_SERVER_URL = "https://discord.gg/bqwkjkHCn";
